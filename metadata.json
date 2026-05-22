@@ -1,0 +1,6 @@
+{
+  "name": "Santo Cee",
+  "description": "Premium Auto Detailing across Arizona - mobile service that comes to you with elegant care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
