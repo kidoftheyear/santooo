@@ -86,36 +86,26 @@ export default function Services({ onOpenBooking }: ServicesProps) {
               >
                 {/* Premium Featured Banner */}
                 {pkg.isPremium && (
-                  <div className="absolute top-0 inset-x-0 bg-[#f59e0b] text-neutral-950 text-center py-1.5 text-[10px] font-mono font-black tracking-widest uppercase z-10">
+                  <div className="w-full bg-[#f59e0b] text-neutral-950 text-center py-1.5 text-[10px] font-mono font-black tracking-widest uppercase">
                     ★ RECOMMENDED SHOWROOM SIGNATURE ★
                   </div>
                 )}
-
-                {/* Card Header Image block */}
-                <div className="h-48 relative overflow-hidden bg-neutral-950">
-                  <img 
-                    src={pkg.image} 
-                    alt={pkg.name} 
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover opacity-60 hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#12081d] via-transparent to-transparent" />
-                  
-                  {/* Duration pill overlay */}
-                  <div className="absolute bottom-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 bg-black/80 text-[10px] font-mono font-semibold text-neutral-300 border border-white/5 uppercase rounded-none">
-                    <Clock size={11} className="text-[#f59e0b]" />
-                    {pkg.duration}
-                  </div>
-                </div>
 
                 {/* Content Core Body */}
                 <div className="p-6 flex flex-col flex-grow bg-[#12081d]/20">
                   
                   <div className="mb-4">
-                    <h3 className="font-display text-xl font-bold uppercase text-white tracking-wider">
-                      {pkg.name}
-                    </h3>
-                    <p className="text-xs text-neutral-400 mt-1.5 min-h-[32px] font-light">
+                    <div className="flex items-center justify-between gap-4 flex-wrap">
+                      <h3 className="font-display text-xl font-bold uppercase text-white tracking-wider">
+                        {pkg.name}
+                      </h3>
+                      {/* Duration pill */}
+                      <div className="inline-flex items-center gap-1 px-2.5 py-1 bg-black/80 text-[10px] font-mono font-semibold text-neutral-300 border border-white/5 uppercase rounded-none">
+                        <Clock size={11} className="text-[#f59e0b]" />
+                        {pkg.duration}
+                      </div>
+                    </div>
+                    <p className="text-xs text-neutral-400 mt-2 min-h-[32px] font-light">
                       {pkg.tagline}
                     </p>
                   </div>
